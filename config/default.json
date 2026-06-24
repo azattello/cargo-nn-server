@@ -1,0 +1,5 @@
+{
+    "serverPort" : 3001,
+    "dbUrl": "mongodb+srv://azatabdykalli_db_user:50gSvtBSkkgjLGTm@cluster0.gyo2z4r.mongodb.net/?appName=Cluster0",
+    "secretKey" : "mern-secret-key"
+}
